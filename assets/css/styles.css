@@ -134,6 +134,8 @@ a {
   height: 100%;
   max-width: none;
   max-height: none;
+  /* Keep the entering panel from creating a dialog scroll area. */
+  overflow: clip;
   background: transparent;
   border: 0;
 }
